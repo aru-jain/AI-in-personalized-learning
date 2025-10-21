@@ -1,0 +1,7 @@
+[
+    {"id": 1, "topic": "Variables", "difficulty": "Easy", "content": "Introduction to variables"},
+    {"id": 2, "topic": "Loops", "difficulty": "Medium", "content": "For and while loops"},
+    {"id": 3, "topic": "Functions", "difficulty": "Medium", "content": "Defining and calling functions"},
+    {"id": 4, "topic": "Recursion", "difficulty": "Hard", "content": "Recursive functions in Python"},
+    {"id": 5, "topic": "OOP", "difficulty": "Hard", "content": "Classes and objects"}
+]

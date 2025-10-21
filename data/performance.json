@@ -1,0 +1,5 @@
+[
+    {"learner_id": 1, "lesson_id": 1, "score": 90, "time_spent": 10, "attempts": 1},
+    {"learner_id": 1, "lesson_id": 2, "score": 50, "time_spent": 15, "attempts": 2},
+    {"learner_id": 1, "lesson_id": 4, "score": 30, "time_spent": 20, "attempts": 3}
+]
